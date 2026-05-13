@@ -13,3 +13,7 @@ __pycache__/
 
 # OS
 .DS_Store
+
+# Jupyter MCP — local-only token, do not share
+.jupyter-token
+jupyter.log
